@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="mg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fanamarinana - INSI Hackathon</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">INSI</div>
+        <div class="lang-switch">
+            <button class="active">MG</button>
+            <button>FR</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="search-section">
+            <h1>FANAMARINANA</h1>
+            <p>Ampidiro eto ny rohy na lahatsoratra hojerena.</p>
+            
+            <div class="input-group">
+                <input type="text" placeholder="Ex: facebook.com/..." id="userInput">
+                <button onclick="analyzeData()" id="btn-check">JEREO</button>
+            </div>
+        </section>
+
+        <section id="loading-section" class="hidden">
+            <div class="loader"></div>
+            <p>Fanadihadiana ataon'ny AI INSI...</p>
+            <span class="subtext">Mahartra segondra vitsy monja izany.</span>
+        </section>
+
+        <section id="result-section" class="hidden">
+            <div class="card marina">
+                <div class="status-icon">✓</div>
+                <h2>MARINA</h2>
+                <div class="ai-explanation">
+                    <strong>Fanazavana AI:</strong> Ity loharano ity dia avy amin'ny sehatra ofisialy sy azo itokisana.
+                </div>
+                <button class="btn-whatsapp">Zerao amin'ny WhatsApp</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#">Mombanomba</a>
+        <a href="#">Politika fiarovana</a>
+    </footer>
+
+    <script>
+        function analyzeData() {
+            document.getElementById('search-section').classList.add('hidden');
+            document.getElementById('loading-section').classList.remove('hidden');
+
+            // Simulation de l'appel IA (3 secondes)
+            setTimeout(() => {
+                document.getElementById('loading-section').classList.add('hidden');
+                document.getElementById('result-section').classList.remove('hidden');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
